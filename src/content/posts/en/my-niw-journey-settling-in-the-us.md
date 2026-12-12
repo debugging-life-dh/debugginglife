@@ -1,9 +1,9 @@
 ---
-title: "My NIW Journey: From 44 to 50, Settling in the US"
+title: "My NIW Journey: Settling in the US After 4.5 Years"
 pubDatetime: 2026-11-30T17:30
 description: >-
-  My 4.5-year EB2-NIW green card journey from age 44 to settling in California
-  at 50 — lessons learned and practical advice for NIW applicants.
+  My 4.5-year EB2-NIW green card journey to settling in California — lessons
+  learned and practical advice for NIW applicants.
 tags:
   - NIW
   - California
@@ -17,7 +17,7 @@ ogImage: /images/amogh-manjunath-HksFlo1t8iA-unsplash.jpg
 ---
 ![My NIW Journey](/images/amogh-manjunath-HksFlo1t8iA-unsplash.jpg)
 
-In April 2018, through a recommendation from a colleague, I met a Korean-American immigration attorney specializing in NIW cases and began to dream of immigrating to the US. At the time, I was 44 years old and expected to receive my green card within two years and start a new life in America.
+In April 2018, through a recommendation from a colleague, I met a Korean-American immigration attorney specializing in NIW cases and began to dream of immigrating to the US. At the time, I expected to receive my green card within two years and start a new life in America.
 
 However, reality was different from my expectations. With no insight into the internal procedures of USCIS, NVC, and the embassy, I had to wait endlessly. More than four and a half years passed, far longer than I anticipated. Honestly, it wasn't easy. I was constantly plagued by anxiety and impatience, and there were times when I wanted to give up.
 
