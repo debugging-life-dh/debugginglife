@@ -128,7 +128,7 @@ const isActive = (path: string) => {
                 {isActive("/archives") && (
                   <span
                     aria-hidden="true"
-                    class="bg-accent max-sm:hidden sm:absolute sm:bottom-0 sm:h-[3px] sm:w-6 sm:rounded-full"
+                    class="bg-accent max-sm:hidden sm:absolute sm:bottom-0 sm:left-1/2 sm:h-[3px] sm:w-6 sm:-translate-x-1/2 sm:rounded-full"
                   />
                 )}
               </LinkButton>
@@ -149,7 +149,7 @@ const isActive = (path: string) => {
                 {isActive("/search") && (
                   <span
                     aria-hidden="true"
-                    class="bg-accent absolute bottom-0 h-[3px] w-6 rounded-full max-sm:inset-s-1"
+                    class="bg-accent absolute bottom-0 left-1/2 h-[3px] w-6 -translate-x-1/2 rounded-full"
                   />
                 )}
               </LinkButton>
