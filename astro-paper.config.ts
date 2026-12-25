@@ -2,8 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    // 임시 도메인 (나중에 debugginglife.dev로 전환 시 여기와 public/CNAME을 변경하세요)
-    url: "https://expatlife.click/",
+    url: "https://debugginglife.fyi/",
     title: "Debugging Life",
     description: "Debugging Life — 개발, 해외 생활, 그리고 일상의 기록.",
     author: "dreamydh",
