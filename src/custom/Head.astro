@@ -9,6 +9,20 @@ type Props = {
 };
 ---
 
+<!-- Google Analytics 4 (GA4) -->
+<script
+  is:inline
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=G-V5YBGK00VT"></script>
+<script is:inline>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", "G-V5YBGK00VT");
+</script>
+
 <!-- Google AdSense -->
 <meta name="google-adsense-account" content="ca-pub-1215431971894114" />
 <script
