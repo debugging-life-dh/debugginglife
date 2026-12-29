@@ -3,3 +3,63 @@
 // or widgets here. This file is yours: AstroPaper never changes it
 // after release.
 ---
+
+<style is:global>
+  #article img {
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    if (window.__dlCopyProtectionBound) return;
+    window.__dlCopyProtectionBound = true;
+
+    // 1. Append source attribution when copying text from an article
+    document.addEventListener("copy", function (e) {
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed) return;
+      const text = sel.toString().trim();
+      if (text.length < 20) return;
+
+      const anchor = sel.anchorNode;
+      const el =
+        anchor && anchor.nodeType === 3 ? anchor.parentElement : anchor;
+      if (!el || !el.closest || !el.closest("#article")) return;
+
+      const isKo = document.documentElement.lang === "ko";
+      const credit = isKo
+        ? "\n\n출처: Debugging Life (" + window.location.href + ")"
+        : "\n\nSource: Debugging Life (" + window.location.href + ")";
+
+      if (e.clipboardData) {
+        e.clipboardData.setData("text/plain", text + credit);
+        e.preventDefault();
+      }
+    });
+
+    // 2. Prevent casual right-click & drag saving on article images
+    document.addEventListener("contextmenu", function (e) {
+      if (
+        e.target &&
+        e.target.tagName === "IMG" &&
+        e.target.closest &&
+        e.target.closest("#article")
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    document.addEventListener("dragstart", function (e) {
+      if (
+        e.target &&
+        e.target.tagName === "IMG" &&
+        e.target.closest &&
+        e.target.closest("#article")
+      ) {
+        e.preventDefault();
+      }
+    });
+  })();
+</script>
